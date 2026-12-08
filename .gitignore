@@ -1,0 +1,9 @@
+# Data mentah dan hasil olahan (ukurannya besar)
+data/
+*.csv
+*.csv.gz
+*.parquet
+
+# File sementara
+.ipynb_checkpoints/
+__pycache__/
